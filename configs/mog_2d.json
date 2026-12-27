@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "n_modes": 8,
+  "radius": 2.0,
+  "std": 0.06,
+  "n_samples": 16000,
+  "batch_size": 256,
+  "steps": 1200,
+  "latent_dim": 16,
+  "hidden_dim": 128,
+  "lr_g": 0.0005,
+  "lr_d": 0.0005,
+  "gp_lambda": 1.0,
+  "r1_gamma": 0.5,
+  "eval_every": 100,
+  "n_eval": 2000,
+  "methods": [
+    {"name": "vanilla_gan", "label": "Vanilla JS-GAN", "n_critic": 1, "optim": "adam"},
+    {"name": "ns_gan", "label": "NS-GAN", "n_critic": 1, "optim": "adam"},
+    {"name": "r1_gan", "label": "R1-GAN", "n_critic": 1, "optim": "adam"},
+    {"name": "wgan_gp", "label": "WGAN-GP", "n_critic": 3, "optim": "adam"}
+  ]
+}

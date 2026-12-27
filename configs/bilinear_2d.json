@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "matrix_scale": 1.0,
+  "init_x": [1.5, -1.0],
+  "init_y": [1.2, 1.4],
+  "steps": 250,
+  "lr": 0.20,
+  "co_gamma": 0.5,
+  "ogda_lr": 0.20,
+  "eg_lr": 0.20
+}

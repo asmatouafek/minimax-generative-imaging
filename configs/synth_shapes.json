@@ -1,0 +1,28 @@
+{
+  "seeds": [42, 123, 2025],
+  "dataset": "synth_shapes",
+  "n_classes": 8,
+  "image_size": 28,
+  "n_train": 6400,
+  "n_test": 1200,
+  "batch_size": 64,
+  "latent_dim": 32,
+  "g_base_channels": 28,
+  "d_base_channels": 16,
+  "classifier_epochs": 6,
+  "steps": 600,
+  "lr_g": 0.0009,
+  "lr_d": 0.0009,
+  "gp_lambda": 10.0,
+  "r1_gamma": 0.5,
+  "eval_every": 150,
+  "n_eval": 1024,
+  "ablation_n_critic": [1, 3, 5],
+  "ablation_steps": 450,
+  "methods": [
+    {"name": "vanilla_gan", "label": "Vanilla JS-GAN", "n_critic": 1},
+    {"name": "ns_gan", "label": "NS-GAN", "n_critic": 1},
+    {"name": "r1_gan", "label": "R1-GAN", "n_critic": 1},
+    {"name": "wgan_gp", "label": "WGAN-GP", "n_critic": 3}
+  ]
+}
